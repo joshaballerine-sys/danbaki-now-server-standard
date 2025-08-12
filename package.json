@@ -1,0 +1,18 @@
+{
+  "name": "danbaki-now-server",
+  "version": "1.0.0",
+  "description": "NOWPayments webhook + Solana SPL auto-distributor for DNBK presale",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.3.7",
+    "@solana/web3.js": "^1.78.0",
+    "body-parser": "^1.20.2",
+    "bs58": "^5.0.0",
+    "crypto": "^1.0.1",
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  }
+}
